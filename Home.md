@@ -1,7 +1,6 @@
 Database Schema
 
-<img width="831" alt="Screen Shot 2022-03-15 at 10 09 30 AM" src="https://user-images.githubusercontent.com/83353737/158396261-f7eff233-b3ec-4c0e-9642-b3a50924a0db.png">
-
+<img width="818" alt="Screen Shot 2022-03-15 at 10 40 55 AM" src="https://user-images.githubusercontent.com/83353737/158402815-ef627ffc-14f4-4056-811a-ebc3788209a5.png">
 
 Wireframes
 
