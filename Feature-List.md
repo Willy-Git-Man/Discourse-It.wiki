@@ -8,4 +8,4 @@
 # My MVPs are:
 ## 1: Users can Create/Read/Update/Delete 'Channels'
 ## 2: Users can Create/Read/Delete/Update 'Posts'
-## 3: Users can Create/Read/Delete 'Follows'
+## 3: (Bonus) Users an direct message other users through a WebSocket
