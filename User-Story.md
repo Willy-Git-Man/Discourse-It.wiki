@@ -75,17 +75,8 @@
 * When I click the delete button, my post will be removed from the channel.
 
 
-# Follows
-## Create Follow
-* As a registered and authorized user, I want to be able follow other users, so I can access and interact with their channels.
-### Acceptance Criteria
-* When I'm on a user profile page, there will be a "follow" button.
-* When I click the button, the "follow" button will change to "unfollow" to ease the unfollowing process.
-* The author's channels will then appear on their feed where I can access them.
+# (Bonus:coming soon)
+## Messages
+* As a registered and authorized user, I want to be able to message other Users
+* There will be a chat icon next to other User's names in the User List
 
-## Delete Follow
-* As a registered and authorized user, I want to be able to unfollow anyone I have followed, so I can no longer access or participate in their channels.
-### Acceptance Criteria
-* When I'm on a user profile page there will be a "unfollow" button next to the user's name.
-* When I click the button, the "follow" button will change to "unfollow".
-* The author's channels will then no longer appear on their page.
